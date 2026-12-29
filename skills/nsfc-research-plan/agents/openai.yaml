@@ -1,0 +1,4 @@
+interface:
+  display_name: "NSFC 研究内容与方案"
+  short_description: "直接生成申请书的研究内容正文"
+  default_prompt: "用 $nsfc-research-plan 承接我的立项依据，直接生成申请书「研究内容」正文。请输出完整连续的正文，不附写作建议、核查表或修订说明。"

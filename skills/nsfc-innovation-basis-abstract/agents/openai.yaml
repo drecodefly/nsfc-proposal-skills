@@ -1,0 +1,4 @@
+interface:
+  display_name: "NSFC 创新、研究基础与摘要"
+  short_description: "直接生成创新、研究基础和摘要正文"
+  default_prompt: "用 $nsfc-innovation-basis-abstract 承接前面的立项依据与研究内容，直接写出创新表述、研究基础及中英文摘要的申请书正文。只输出正文；研究基础仅据我提供的真实材料书写。"

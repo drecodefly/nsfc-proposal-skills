@@ -1,0 +1,4 @@
+interface:
+  display_name: "NSFC 文献与立项依据"
+  short_description: "核实文献、凝练问题并生成立项依据正文草稿"
+  default_prompt: "用 $nsfc-literature-rationale 检索并核实与我的研究主题相关的文献，凝练科学问题，生成有引文和参考文献的完整立项依据正文草稿。"

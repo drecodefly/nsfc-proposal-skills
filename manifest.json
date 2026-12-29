@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "built_on": "2026-12-27",
+  "entry_skill": "nsfc-proposal-workflow",
+  "standalone_skills": [
+    "nsfc-policy-verifier",
+    "nsfc-literature-rationale",
+    "nsfc-research-plan",
+    "nsfc-innovation-basis-abstract",
+    "nsfc-diagnose-revise",
+    "nsfc-final-polish"
+  ],
+  "optional_external_skills": [
+    "nsfc-multisource-literature",
+    "nsfc-figure",
+    "nsfc-case-library"
+  ],
+  "files": [
+    {
+      "path": "skills/nsfc-policy-verifier/agents/openai.yaml",
+      "sha256": "9118f4607541c144c5c63b1065c882a95b97e3f2bfab9849f17c6826320d0c58",
+      "bytes": 131
+    },
+    {
+      "path": "skills/nsfc-policy-verifier/scripts/check_ledger.py",
+      "sha256": "d3828d666ce6411c3e9812a89fe2b444078cd3177bfe6b4e3bc9f6e9ff9802fd",
+      "bytes": 11395
+    },
+    {
+      "path": "skills/nsfc-policy-verifier/SKILL.md",
+      "sha256": "74868b1cbea573209e662439c9124667cac898ad4db83c36621ba89f9687784f",
+      "bytes": 4664
+    },
+    {
+      "path": "skills/nsfc-policy-verifier/tests/test_check_ledger.py",
+      "sha256": "15564b71c136f309d0711877fb44f7b06aa424342e64b1f5ecc67dc1bdd972d3",
+      "bytes": 3290
+    },
+    {
+      "path": "skills/nsfc-literature-rationale/agents/openai.yaml",
+      "sha256": "be7aee76dc32893282afb9773243d1982d7bbbcd9e5fa8680edf648da1f04c7e",
+      "bytes": 337
+    },
+    {
+      "path": "skills/nsfc-literature-rationale/references/case-writing-lessons.md",
+      "sha256": "34398dba3afa5edeb813793a7cec34007d1d8ed44bf632dd585aa5a31e59f440",
+      "bytes": 5422
+    },
+    {
+      "path": "skills/nsfc-literature-rationale/references/problem-card.md",
+      "sha256": "e41adb06e222c7fb182831df520f319a16f27b7d830650f39342f2edd1e63ebe",
+      "bytes": 1759
+    },
+    {
+      "path": "skills/nsfc-literature-rationale/SKILL.md",
+      "sha256": "9d8b98f2b00299f86a33ccf162c93784e30f9acfac006f57f1c17f121df99644",
+      "bytes": 9601
+    },
+    {
+      "path": "skills/nsfc-research-plan/agents/openai.yaml",
+      "sha256": "b2207c8bdd33f33613d7cfc33530061d333583e4b76633b6998bdead53891f60",
+      "bytes": 327
+    },
+    {
+      "path": "skills/nsfc-research-plan/references/case-writing-lessons.md",
+      "sha256": "34398dba3afa5edeb813793a7cec34007d1d8ed44bf632dd585aa5a31e59f440",
+      "bytes": 5422
+    },
+    {
+      "path": "skills/nsfc-research-plan/SKILL.md",
+      "sha256": "2ce569833dc52640f72fb6da715b499d8bf0b7acee421dcb8ef81b31038fdeb6",
+      "bytes": 8041
+    },
+    {
+      "path": "skills/nsfc-innovation-basis-abstract/agents/openai.yaml",
+      "sha256": "53480c887e62daa986d1db6587da4b77f96a88e4aca4865667f871642bd8f8b9",
+      "bytes": 390
+    },
+    {
+      "path": "skills/nsfc-innovation-basis-abstract/references/case-writing-lessons.md",
+      "sha256": "34398dba3afa5edeb813793a7cec34007d1d8ed44bf632dd585aa5a31e59f440",
+      "bytes": 5422
+    },
+    {
+      "path": "skills/nsfc-innovation-basis-abstract/scripts/check_abstract.py",
+      "sha256": "c44ed1650983045c868bc65acf34d82f5e10cd94376097a8fdce0da4b3dae84d",
+      "bytes": 2245
+    },
+    {
+      "path": "skills/nsfc-innovation-basis-abstract/SKILL.md",
+      "sha256": "993165eb9ec5d43046322b5f15908296160077036e331d5f7d64438163bedf52",
+      "bytes": 7108
+    },
+    {
+      "path": "skills/nsfc-diagnose-revise/agents/openai.yaml",
+      "sha256": "17a8804aac3708ee5e98c1229f1438e629a16dfcac9996a1cf3a4d00126a6987",
+      "bytes": 134
+    },
+    {
+      "path": "skills/nsfc-diagnose-revise/references/case-writing-lessons.md",
+      "sha256": "34398dba3afa5edeb813793a7cec34007d1d8ed44bf632dd585aa5a31e59f440",
+      "bytes": 5422
+    },
+    {
+      "path": "skills/nsfc-diagnose-revise/references/claim-citation-review.md",
+      "sha256": "0cc6b80acefd10516e332e076acc7e5552d67754569f1c119dfd05891a29d0bd",
+      "bytes": 2129
+    },
+    {
+      "path": "skills/nsfc-diagnose-revise/references/review-dimensions.md",
+      "sha256": "a4b0f117335bdbc99474f00b368e00a7dff905ebaccd09607f683ba48515593a",
+      "bytes": 3120
+    },
+    {
+      "path": "skills/nsfc-diagnose-revise/SKILL.md",
+      "sha256": "e42ffecba3af961089a983dd22eb39a5e8ed7557a63e42e3aa86962c362dfe0a",
+      "bytes": 10816
+    },
+    {
+      "path": "skills/nsfc-final-polish/agents/openai.yaml",
+      "sha256": "7d4f61f6a718c9835224da129e6f9eb32f63b86e0ce5013704e354b31ffa854f",
+      "bytes": 140
+    },
+    {
+      "path": "skills/nsfc-final-polish/references/style-and-precision.md",
+      "sha256": "c72a442204a39b521b68269ee74ef906d09daf2eab67872fdbb723a05af771e5",
+      "bytes": 2315
+    },
+    {
+      "path": "skills/nsfc-final-polish/scripts/check_fidelity.py",
+      "sha256": "ce6e6f6c2ab09d2f07889aa2c3ac3b8a0767d4b6c71d282b4f9707bd33d8149b",
+      "bytes": 2214
+    },
+    {
+      "path": "skills/nsfc-final-polish/scripts/check_submission.py",
+      "sha256": "24db15aa59ffeaddef83fbb4d8292b8c5182b8eb23680d30aa723b71c073af0d",
+      "bytes": 5861
+    },
+    {
+      "path": "skills/nsfc-final-polish/SKILL.md",
+      "sha256": "7e988a7210b4578b8fe0cbb024402e3aa25d41a0c4888d7f350d3e68cb86ec11",
+      "bytes": 4758
+    },
+    {
+      "path": "skills/nsfc-proposal-workflow/agents/openai.yaml",
+      "sha256": "ecab462110353a9255c4cd5bb14a8a4e14963dd54e00cd774adf524cc70da064",
+      "bytes": 140
+    },
+    {
+      "path": "skills/nsfc-proposal-workflow/references/case-writing-lessons.md",
+      "sha256": "34398dba3afa5edeb813793a7cec34007d1d8ed44bf632dd585aa5a31e59f440",
+      "bytes": 5422
+    },
+    {
+      "path": "skills/nsfc-proposal-workflow/references/optional-checks.md",
+      "sha256": "02f02d913a2ecc948688980a376c1c5b6ac6e2f60a4b6ce26883a6f1ce722776",
+      "bytes": 2937
+    },
+    {
+      "path": "skills/nsfc-proposal-workflow/references/word-layout.md",
+      "sha256": "68be99283e7342c32f09461a7ce06284c43a0d151a6c1bb4588976483d3eac31",
+      "bytes": 5696
+    },
+    {
+      "path": "skills/nsfc-proposal-workflow/scripts/check_docx_figures.py",
+      "sha256": "c91375912fdee6cfd92883b4eab04bcdf7bcd2ac3d190054ce1f86d1519672b8",
+      "bytes": 6317
+    },
+    {
+      "path": "skills/nsfc-proposal-workflow/scripts/word_style.py",
+      "sha256": "9ce87b29c5caaa36a2d4533e9138d8f27031fcd7f621943f68eb695adb0d730e",
+      "bytes": 11265
+    },
+    {
+      "path": "skills/nsfc-proposal-workflow/scripts/workflow_state.py",
+      "sha256": "bc0e1fa22ff16e190f93a36fce7d25deca2dc0b31882dd39252878db5fefadcf",
+      "bytes": 10361
+    },
+    {
+      "path": "skills/nsfc-proposal-workflow/SKILL.md",
+      "sha256": "2e309e61f3c1a8576760a2028bf157b25c70fe122104b567554caba265a754ed",
+      "bytes": 15801
+    }
+  ]
+}

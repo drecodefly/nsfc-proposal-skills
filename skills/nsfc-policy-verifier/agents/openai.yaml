@@ -1,0 +1,3 @@
+interface:
+  display_name: "NSFC 政策核验"
+  short_description: "逐条核对当年官方要求、来源和待确认事项"

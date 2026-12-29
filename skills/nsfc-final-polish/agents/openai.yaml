@@ -1,0 +1,3 @@
+interface:
+  display_name: "NSFC 润色与终检"
+  short_description: "润色完整正文，检查不严谨表述及数字引文保真"

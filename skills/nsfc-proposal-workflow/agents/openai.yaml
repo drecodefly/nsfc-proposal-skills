@@ -1,0 +1,3 @@
+interface:
+  display_name: "NSFC 申请书总流程"
+  short_description: "按需串联六个独立模块，完成正文到诊断润色"

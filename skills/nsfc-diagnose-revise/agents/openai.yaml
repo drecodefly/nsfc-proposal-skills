@@ -1,0 +1,3 @@
+interface:
+  display_name: "NSFC 诊断与修订"
+  short_description: "定位问题，展示修改前后，并输出修订正文"
